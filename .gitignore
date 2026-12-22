@@ -6,3 +6,6 @@ data/
 *.db
 *.db-wal
 *.db-shm
+
+# local MCP client config (may hold tokens / machine paths)
+.mcp.json
